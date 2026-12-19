@@ -1,0 +1,13 @@
+Type,RawRow,Month,RawValue,CleanedValue,SalesImpact,RowImpact,Rule
+Duplicate row,25,2020-11,"533,981",Removed,-533981.0,-1,Month already present - keep first occurrence
+Duplicate row,51,2022-12,"716,752",Removed,-716752.0,-1,Month already present - keep first occurrence
+Non-standard date format,30,2021-04,'Apr-2021',2021-04-30,0.0,0,"Parse dd/mm/yyyy or Mon-yyyy, snap to month-end"
+Non-standard date format,69,2024-06,'30/06/2024',2024-06-30,0.0,0,"Parse dd/mm/yyyy or Mon-yyyy, snap to month-end"
+Non-standard date format,89,2026-02,'28/02/2026',2026-02-28,0.0,0,"Parse dd/mm/yyyy or Mon-yyyy, snap to month-end"
+Sales stored as formatted text,6,2019-05,"'$534,165'","534,165",534165.0,0,"Strip $ and thousands separators, convert to number"
+Sales stored as formatted text,42,2022-04,"'$665,943'","665,943",665943.0,0,"Strip $ and thousands separators, convert to number"
+Sales stored as formatted text,85,2025-10,"'$712,145'","712,145",712145.0,0,"Strip $ and thousands separators, convert to number"
+Negative sales (sign error),34,2021-08,"-614,617","614,617",1229234.0,0,Sales cannot be negative - flip sign
+Negative sales (sign error),58,2023-07,"-668,702","668,702",1337404.0,0,Sales cannot be negative - flip sign
+Decimal-shift error,17,2020-04,"4,029,950","402,995",-3626955.0,0,Value is 8.1x the local median - shift decimal by 10^1
+Decimal-shift error,38,2021-12,"6,882,020","688,202",-6193818.0,0,Value is 11.1x the local median - shift decimal by 10^1

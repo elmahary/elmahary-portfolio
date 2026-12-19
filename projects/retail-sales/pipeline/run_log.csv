@@ -1,0 +1,2 @@
+Run timestamp,Status,Raw rows,Clean rows,Issues fixed,Validation tests passed,Reconciled to control totals,Next-year forecast ($M),Raw file
+20261217_214903,OK,96,94,12,9 / 9,YES,8838746.0,demo_messy_extract.csv
