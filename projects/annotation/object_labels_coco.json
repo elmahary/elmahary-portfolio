@@ -1,0 +1,558 @@
+{
+  "info": {
+    "description": "Synthetic sample: object labels, COCO-style. Illustrative frames drawn programmatically; no real footage or people.",
+    "version": "1.0",
+    "bbox_format": "[x, y, width, height] in pixels, origin top-left"
+  },
+  "licenses": [],
+  "categories": [
+    {
+      "id": 1,
+      "name": "person",
+      "supercategory": "human"
+    },
+    {
+      "id": 2,
+      "name": "car",
+      "supercategory": "vehicle"
+    },
+    {
+      "id": 3,
+      "name": "motorcycle",
+      "supercategory": "vehicle"
+    },
+    {
+      "id": 4,
+      "name": "market_stall",
+      "supercategory": "object"
+    },
+    {
+      "id": 5,
+      "name": "fruit_display",
+      "supercategory": "object"
+    },
+    {
+      "id": 6,
+      "name": "tree",
+      "supercategory": "scenery"
+    },
+    {
+      "id": 7,
+      "name": "traffic_sign",
+      "supercategory": "object"
+    },
+    {
+      "id": 8,
+      "name": "building",
+      "supercategory": "scenery"
+    },
+    {
+      "id": 9,
+      "name": "whiteboard",
+      "supercategory": "object"
+    },
+    {
+      "id": 10,
+      "name": "display_screen",
+      "supercategory": "object"
+    },
+    {
+      "id": 11,
+      "name": "wall_clock",
+      "supercategory": "object"
+    },
+    {
+      "id": 12,
+      "name": "table",
+      "supercategory": "object"
+    },
+    {
+      "id": 13,
+      "name": "laptop",
+      "supercategory": "object"
+    },
+    {
+      "id": 14,
+      "name": "coffee_cup",
+      "supercategory": "object"
+    },
+    {
+      "id": 15,
+      "name": "phone",
+      "supercategory": "object"
+    }
+  ],
+  "images": [
+    {
+      "id": 1,
+      "file_name": "street_scene_frame_00340.png",
+      "annotated_preview": "street_scene_frame_00340_annotated.webp",
+      "width": 1280,
+      "height": 720,
+      "clip": "street_scene",
+      "frame_index": 340,
+      "timestamp_sec": 13.6
+    },
+    {
+      "id": 2,
+      "file_name": "office_meeting_frame_00400.png",
+      "annotated_preview": "office_meeting_frame_00400_annotated.webp",
+      "width": 1280,
+      "height": 720,
+      "clip": "office_meeting",
+      "frame_index": 400,
+      "timestamp_sec": 16.0
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 8,
+      "instance_id": "S01",
+      "bbox": [
+        0,
+        120,
+        260,
+        350
+      ],
+      "area": 91000,
+      "iscrowd": 0,
+      "attributes": {
+        "occlusion": "none",
+        "truncated": true,
+        "state": "static"
+      }
+    },
+    {
+      "id": 2,
+      "image_id": 1,
+      "category_id": 8,
+      "instance_id": "S02",
+      "bbox": [
+        860,
+        100,
+        420,
+        370
+      ],
+      "area": 155400,
+      "iscrowd": 0,
+      "attributes": {
+        "occlusion": "none",
+        "truncated": true,
+        "state": "static"
+      }
+    },
+    {
+      "id": 3,
+      "image_id": 1,
+      "category_id": 6,
+      "instance_id": "S03",
+      "bbox": [
+        550,
+        150,
+        180,
+        320
+      ],
+      "area": 57600,
+      "iscrowd": 0,
+      "attributes": {
+        "occlusion": "partial",
+        "truncated": false,
+        "state": "static"
+      }
+    },
+    {
+      "id": 4,
+      "image_id": 1,
+      "category_id": 4,
+      "instance_id": "S04",
+      "bbox": [
+        280,
+        330,
+        420,
+        180
+      ],
+      "area": 75600,
+      "iscrowd": 0,
+      "attributes": {
+        "occlusion": "none",
+        "truncated": false,
+        "state": "static"
+      }
+    },
+    {
+      "id": 5,
+      "image_id": 1,
+      "category_id": 5,
+      "instance_id": "S05",
+      "bbox": [
+        318,
+        426,
+        206,
+        24
+      ],
+      "area": 4944,
+      "iscrowd": 0,
+      "attributes": {
+        "occlusion": "none",
+        "truncated": false,
+        "state": "static",
+        "item_count": 8
+      }
+    },
+    {
+      "id": 6,
+      "image_id": 1,
+      "category_id": 1,
+      "instance_id": "S06",
+      "bbox": [
+        372,
+        356,
+        56,
+        98
+      ],
+      "area": 5488,
+      "iscrowd": 0,
+      "attributes": {
+        "occlusion": "partial",
+        "truncated": false,
+        "state": "standing",
+        "role": "vendor"
+      }
+    },
+    {
+      "id": 7,
+      "image_id": 1,
+      "category_id": 1,
+      "instance_id": "S07",
+      "bbox": [
+        732,
+        336,
+        56,
+        184
+      ],
+      "area": 10304,
+      "iscrowd": 0,
+      "attributes": {
+        "occlusion": "none",
+        "truncated": false,
+        "state": "standing",
+        "role": "customer"
+      }
+    },
+    {
+      "id": 8,
+      "image_id": 1,
+      "category_id": 2,
+      "instance_id": "S08",
+      "bbox": [
+        80,
+        545,
+        220,
+        122
+      ],
+      "area": 26840,
+      "iscrowd": 0,
+      "attributes": {
+        "occlusion": "none",
+        "truncated": false,
+        "state": "driving"
+      }
+    },
+    {
+      "id": 9,
+      "image_id": 1,
+      "category_id": 3,
+      "instance_id": "S09",
+      "bbox": [
+        922,
+        590,
+        166,
+        78
+      ],
+      "area": 12948,
+      "iscrowd": 0,
+      "attributes": {
+        "occlusion": "none",
+        "truncated": false,
+        "state": "driving",
+        "motion_blur": true
+      }
+    },
+    {
+      "id": 10,
+      "image_id": 1,
+      "category_id": 7,
+      "instance_id": "S10",
+      "bbox": [
+        1150,
+        230,
+        70,
+        240
+      ],
+      "area": 16800,
+      "iscrowd": 0,
+      "attributes": {
+        "occlusion": "none",
+        "truncated": false,
+        "state": "static"
+      }
+    },
+    {
+      "id": 11,
+      "image_id": 2,
+      "category_id": 9,
+      "instance_id": "O01",
+      "bbox": [
+        80,
+        80,
+        340,
+        200
+      ],
+      "area": 68000,
+      "iscrowd": 0,
+      "attributes": {
+        "occlusion": "none",
+        "truncated": false,
+        "state": "static"
+      }
+    },
+    {
+      "id": 12,
+      "image_id": 2,
+      "category_id": 10,
+      "instance_id": "O02",
+      "bbox": [
+        880,
+        90,
+        300,
+        170
+      ],
+      "area": 51000,
+      "iscrowd": 0,
+      "attributes": {
+        "occlusion": "none",
+        "truncated": false,
+        "state": "static"
+      }
+    },
+    {
+      "id": 13,
+      "image_id": 2,
+      "category_id": 11,
+      "instance_id": "O03",
+      "bbox": [
+        610,
+        90,
+        60,
+        60
+      ],
+      "area": 3600,
+      "iscrowd": 0,
+      "attributes": {
+        "occlusion": "none",
+        "truncated": false,
+        "state": "static"
+      }
+    },
+    {
+      "id": 14,
+      "image_id": 2,
+      "category_id": 12,
+      "instance_id": "O04",
+      "bbox": [
+        200,
+        400,
+        880,
+        180
+      ],
+      "area": 158400,
+      "iscrowd": 0,
+      "attributes": {
+        "occlusion": "none",
+        "truncated": false,
+        "state": "static"
+      }
+    },
+    {
+      "id": 15,
+      "image_id": 2,
+      "category_id": 1,
+      "instance_id": "O05",
+      "bbox": [
+        290,
+        272,
+        80,
+        128
+      ],
+      "area": 10240,
+      "iscrowd": 0,
+      "attributes": {
+        "occlusion": "partial",
+        "truncated": false,
+        "state": "seated",
+        "speaking": false,
+        "role": "host"
+      }
+    },
+    {
+      "id": 16,
+      "image_id": 2,
+      "category_id": 1,
+      "instance_id": "O06",
+      "bbox": [
+        490,
+        272,
+        80,
+        128
+      ],
+      "area": 10240,
+      "iscrowd": 0,
+      "attributes": {
+        "occlusion": "partial",
+        "truncated": false,
+        "state": "seated",
+        "speaking": false,
+        "role": "participant"
+      }
+    },
+    {
+      "id": 17,
+      "image_id": 2,
+      "category_id": 1,
+      "instance_id": "O07",
+      "bbox": [
+        710,
+        272,
+        80,
+        128
+      ],
+      "area": 10240,
+      "iscrowd": 0,
+      "attributes": {
+        "occlusion": "partial",
+        "truncated": false,
+        "state": "seated",
+        "speaking": true,
+        "role": "participant"
+      }
+    },
+    {
+      "id": 18,
+      "image_id": 2,
+      "category_id": 1,
+      "instance_id": "O08",
+      "bbox": [
+        910,
+        272,
+        80,
+        128
+      ],
+      "area": 10240,
+      "iscrowd": 0,
+      "attributes": {
+        "occlusion": "partial",
+        "truncated": false,
+        "state": "seated",
+        "speaking": false,
+        "role": "participant"
+      }
+    },
+    {
+      "id": 19,
+      "image_id": 2,
+      "category_id": 13,
+      "instance_id": "O09",
+      "bbox": [
+        290,
+        360,
+        80,
+        48
+      ],
+      "area": 3840,
+      "iscrowd": 0,
+      "attributes": {
+        "occlusion": "none",
+        "truncated": false,
+        "state": "static"
+      }
+    },
+    {
+      "id": 20,
+      "image_id": 2,
+      "category_id": 13,
+      "instance_id": "O10",
+      "bbox": [
+        490,
+        360,
+        80,
+        48
+      ],
+      "area": 3840,
+      "iscrowd": 0,
+      "attributes": {
+        "occlusion": "none",
+        "truncated": false,
+        "state": "static"
+      }
+    },
+    {
+      "id": 21,
+      "image_id": 2,
+      "category_id": 13,
+      "instance_id": "O11",
+      "bbox": [
+        910,
+        360,
+        80,
+        48
+      ],
+      "area": 3840,
+      "iscrowd": 0,
+      "attributes": {
+        "occlusion": "none",
+        "truncated": false,
+        "state": "static"
+      }
+    },
+    {
+      "id": 22,
+      "image_id": 2,
+      "category_id": 14,
+      "instance_id": "O12",
+      "bbox": [
+        640,
+        378,
+        22,
+        22
+      ],
+      "area": 484,
+      "iscrowd": 0,
+      "attributes": {
+        "occlusion": "none",
+        "truncated": false,
+        "state": "static"
+      }
+    },
+    {
+      "id": 23,
+      "image_id": 2,
+      "category_id": 15,
+      "instance_id": "O13",
+      "bbox": [
+        880,
+        404,
+        14,
+        26
+      ],
+      "area": 364,
+      "iscrowd": 0,
+      "attributes": {
+        "occlusion": "none",
+        "truncated": false,
+        "state": "static"
+      }
+    }
+  ]
+}

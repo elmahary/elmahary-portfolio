@@ -1,0 +1,42 @@
+1
+00:00:00,000 --> 00:00:03,200
+[Ambient: traffic, distant horn]
+
+2
+00:00:03,200 --> 00:00:06,000
+Vendor: Fresh oranges, two for five
+hundred naira!
+
+3
+00:00:06,400 --> 00:00:09,000
+Customer: How much for a bag of six?
+
+4
+00:00:09,200 --> 00:00:12,500
+Vendor: Eight hundred, and I'll add one
+free.
+
+5
+00:00:12,800 --> 00:00:14,500
+[Motorcycle passes, engine noise]
+
+6
+00:00:14,800 --> 00:00:17,600
+Customer: Okay, I'll take it. Do you have
+change for a thousand?
+
+7
+00:00:18,000 --> 00:00:20,500
+Vendor: Yes, one moment.
+
+8
+00:00:21,000 --> 00:00:23,000
+[Overlapping speech, unintelligible]
+
+9
+00:00:23,500 --> 00:00:26,000
+Customer: Thank you, have a good day.
+
+10
+00:00:26,200 --> 00:00:30,000
+[Ambient: traffic continues]

@@ -1,0 +1,50 @@
+1
+00:00:00,000 --> 00:00:03,500
+Host: Good morning everyone, let us start
+the weekly sync.
+
+2
+00:00:04,000 --> 00:00:08,200
+Host: First item is the onboarding
+dashboard release.
+
+3
+00:00:08,800 --> 00:00:13,000
+Speaker 2: We are on track. Testing
+finishes Thursday.
+
+4
+00:00:13,500 --> 00:00:14,800
+[Keyboard typing]
+
+5
+00:00:15,000 --> 00:00:19,500
+Speaker 3: One risk: the data export
+feature still has two open bugs.
+
+6
+00:00:20,000 --> 00:00:23,500
+Host: Can we get those resolved before
+Thursday?
+
+7
+00:00:24,000 --> 00:00:24,900
+[Phone buzzes]
+
+8
+00:00:25,000 --> 00:00:29,000
+Speaker 2: Yes, I will assign both to the
+QA team today.
+
+9
+00:00:29,500 --> 00:00:31,000
+[Laughter]
+
+10
+00:00:31,500 --> 00:00:36,000
+Host: Great. Next item, the customer
+feedback summary.
+
+11
+00:00:36,500 --> 00:00:40,000
+[Overlapping speech, two speakers]
