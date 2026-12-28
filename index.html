@@ -56,34 +56,121 @@ header{position:sticky;top:0;z-index:20;background:rgba(16,16,15,.82);backdrop-f
 .back-link{display:inline-block;color:var(--orange2);font:11px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.08em;margin-bottom:20px}.source-frame{width:100%;min-height:180px;background:#090909;border:1px solid var(--line)}.source-frame img{width:100%;display:block;max-height:520px;object-fit:contain}.source-fallback{display:none;min-height:180px;place-content:center;text-align:center;padding:18px;color:var(--muted);font:12px 'DM Mono',monospace}.source-fallback small{display:block;margin-top:8px;font:11px 'DM Sans',sans-serif}
 @media(max-width:850px){.project-grid{grid-template-columns:1fr 1fr}.metric-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.project-grid,.media-grid,.download-list{grid-template-columns:1fr}.metric-grid{grid-template-columns:1fr 1fr}.project-hero{padding:52px 0 40px}}
-.tool-category{width:100%;border:0!important;padding:12px 0 0!important;color:var(--orange2)!important;font:11px "DM Mono",monospace!important;text-transform:uppercase;letter-spacing:.1em}</style>
+.tool-category{width:100%;border:0!important;padding:12px 0 0!important;color:var(--orange2)!important;font:11px "DM Mono",monospace!important;text-transform:uppercase;letter-spacing:.1em}
+/* ELMAHARY LAB — subtle motion system */
+:root{--motion-ease:cubic-bezier(.22,.7,.2,1)}
+body{overflow-x:hidden}
+header{transition:background .35s ease,border-color .35s ease}
+header:after{content:"";position:absolute;left:0;bottom:-1px;width:100%;height:1px;background:linear-gradient(90deg,transparent,rgba(240,120,60,.45),transparent);opacity:.55;pointer-events:none}
+.visual{isolation:isolate}
+.visual:after{content:"";position:absolute;width:74%;height:74%;border:1px solid rgba(255,173,114,.08);border-radius:50%;transform:rotate(-24deg) scaleY(.38);animation:orbit-drift 18s linear infinite;pointer-events:none}
+.orb{will-change:transform}
+.orb:before{animation:ring-turn 22s ease-in-out infinite alternate}
+.orb:after{animation:ring-turn-reverse 27s ease-in-out infinite alternate}
+.orbit-dot{animation:dot-pulse 3.2s ease-in-out infinite, dot-orbit 12s linear infinite;transform-origin:-105px 105px}
+.visual-label{animation:label-breathe 5s ease-in-out infinite}
+@keyframes ring-turn{from{transform:rotate(-28deg) scaleY(.34)}to{transform:rotate(-12deg) scaleY(.4)}}
+@keyframes ring-turn-reverse{from{transform:rotate(42deg) scaleY(.28)}to{transform:rotate(25deg) scaleY(.34)}}
+@keyframes orbit-drift{to{transform:rotate(336deg) scaleY(.38)}}
+@keyframes dot-pulse{0%,100%{box-shadow:0 0 14px rgba(240,120,60,.55);opacity:.75}50%{box-shadow:0 0 32px rgba(240,120,60,.95);opacity:1}}
+@keyframes dot-orbit{to{transform:rotate(360deg)}}
+@keyframes label-breathe{0%,100%{opacity:.65}50%{opacity:1}}
+.ticker{position:relative}
+.ticker:after{content:"";position:absolute;top:0;bottom:0;left:-35%;width:24%;background:linear-gradient(90deg,transparent,rgba(255,173,114,.08),transparent);transform:skewX(-20deg);animation:ticker-glint 9s ease-in-out infinite;pointer-events:none}
+@keyframes ticker-glint{0%,35%{left:-35%}75%,100%{left:115%}}
+.project-card,.work-card,.service,.process,.tool-list span,.btn{transition:transform .35s var(--motion-ease),border-color .35s ease,background .35s ease,box-shadow .35s ease}
+.project-card:hover{transform:translateY(-7px);box-shadow:0 18px 45px rgba(0,0,0,.22)}
+.project-card .project-media{transition:transform .65s var(--motion-ease),filter .45s ease}
+.project-card:hover .project-media{transform:scale(1.035);filter:saturate(1.08)}
+.project-card{overflow:hidden}
+.service:hover{background:linear-gradient(145deg,rgba(240,120,60,.07),transparent 65%)}
+.tool-list span:not(.tool-category):hover{transform:translateY(-3px);border-color:rgba(240,120,60,.55);color:var(--orange2)}
+.btn:hover{box-shadow:0 8px 26px rgba(240,120,60,.16)}
+.hero>div:first-child>*{animation:hero-rise .85s var(--motion-ease) both}
+.hero>div:first-child>*:nth-child(1){animation-delay:.08s}
+.hero>div:first-child>*:nth-child(2){animation-delay:.18s}
+.hero>div:first-child>*:nth-child(3){animation-delay:.3s}
+.hero>div:first-child>*:nth-child(4){animation-delay:.42s}
+.hero>div:first-child>*:nth-child(5){animation-delay:.54s}
+.hero .visual{animation:hero-visual-in 1.2s var(--motion-ease) both;animation-delay:.2s}
+@keyframes hero-rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes hero-visual-in{from{opacity:0;transform:translateY(18px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+body.motion-ready .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s var(--motion-ease),transform .8s var(--motion-ease)}
+body.motion-ready .reveal.is-visible{opacity:1;transform:translateY(0)}
+body.motion-ready .reveal-delay-1{transition-delay:.1s}
+body.motion-ready .reveal-delay-2{transition-delay:.2s}
+body.motion-ready .reveal-delay-3{transition-delay:.3s}
+.scroll-progress{position:fixed;z-index:50;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--orange),var(--orange2));box-shadow:0 0 12px rgba(240,120,60,.45);pointer-events:none}
+@media(max-width:800px){.project-card:hover{transform:translateY(-3px)}.project-card:hover .project-media{transform:none}}
+@media(prefers-reduced-motion:reduce){
+  .visual:after,.orb:before,.orb:after,.orbit-dot,.visual-label,.ticker:after{animation:none!important}
+  .hero>div:first-child>*,.hero .visual{animation:none!important}
+  body.motion-ready .reveal{opacity:1;transform:none;transition:none}
+  .project-card,.work-card,.service,.process,.tool-list span,.btn{transition:none}
+}
+
+</style>
 </head>
 <body>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 <header><div class="wrap nav"><a class="brand" href="#home">ELMAHARY<span>.</span>LAB</a><nav class="navlinks" id="navlinks"><a href="#about">About</a><a href="#work">Selected work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#tools">Tools &amp; practice</a><a class="nav-cta" href="#contact">Let's talk ↗</a></nav><button aria-expanded="false" aria-label="Open navigation" class="menu" id="menu">☰</button></div></header>
 <main>
 <section class="wrap hero" id="home"><div><div class="eyebrow">Independent practice · Creative × Analytical</div><h1>Ideas with<br/><em>intention.</em></h1><p class="hero-copy"><strong>I'm Abdulmalik Abduljeleel.</strong> I’m a multidisciplinary digital professional who combines analytical thinking, creative production and AI-assisted workflows to solve practical problems.</p><div class="hero-actions"><a class="btn" href="#work">Explore selected work <span>↗</span></a><a class="btn secondary" href="#about">A little about me</a></div><div class="hero-note">CREATIVE THINKING · ANALYTICAL CLARITY · DATA &amp; RESEARCH</div></div><div aria-label="Abstract orange orbital artwork" class="visual"><div class="orb"><span class="orbit-dot"></span></div><div class="visual-label">A MULTIDISCIPLINARY POINT OF VIEW / 001</div></div></section>
 <div class="ticker">CREATIVE MEDIA <span>✳</span> RESEARCH <span>✳</span> QUANTITATIVE ANALYSIS <span>✳</span> AI DATA WORK <span>✳</span> TASK DESIGN <span>✳</span> VISUAL STORYTELLING <span>✳</span></div>
-<section class="section" id="about"><div class="wrap about-grid"><div><div class="eyebrow">01 / The perspective</div><div class="about-mark">Curiosity,<br/>with structure.</div></div><div><p class="about-text">I’m a multidisciplinary digital professional who combines analytical thinking, creative production and AI-assisted workflows to solve practical problems.</p><p class="about-sub">My work spans visual storytelling, quantitative analysis, research and AI data annotation. I enjoy bringing structure to complex tasks, developing thoughtful solutions and producing work with clarity and purpose.</p></div></div></section>
+<section class="section reveal" id="about"><div class="wrap about-grid"><div><div class="eyebrow">01 / The perspective</div><div class="about-mark">Curiosity,<br/>with structure.</div></div><div><p class="about-text">I’m a multidisciplinary digital professional who combines analytical thinking, creative production and AI-assisted workflows to solve practical problems.</p><p class="about-sub">My work spans visual storytelling, quantitative analysis, research and AI data annotation. I enjoy bringing structure to complex tasks, developing thoughtful solutions and producing work with clarity and purpose.</p></div></div></section>
 <section class="section" id="work"><div class="wrap"><div class="section-head"><div><div class="eyebrow">02 / Selected work</div><h2>Different disciplines.<br/>One thoughtful approach.</h2></div><p>Three areas of practice, each with selected work, methods and supporting materials.</p></div>
 
 <div class="project-grid">
-<a class="project-card" href="projects/creative-production/index.html">
+<a class="project-card reveal reveal-delay-1" href="projects/creative-production/index.html">
 <video aria-label="NOIR ÉTERNEL fragrance campaign preview" autoplay="" class="project-media" loop="" muted="" playsinline="" poster="" preload="metadata"><source src="videos/noir-eternel-main.mp4" type="video/mp4"/></video>
 <div class="project-card-body"><span class="tag">01 / Creative</span><h3>Creative Production &amp; Visual Storytelling</h3><p>A collection of visual projects spanning documentary storytelling, product advertising and event coverage. Combining creative direction, video editing and AI-assisted production to create purposeful visual content.</p><span class="card-link">View project ↗</span></div>
 </a>
-<a class="project-card" href="projects/quantitative-analysis/index.html">
+<a class="project-card reveal reveal-delay-2" href="projects/quantitative-analysis/index.html">
 <img alt="U.S. retail sales analysis dashboard" class="project-media" loading="lazy" src="projects/retail-sales/dashboard.png"/>
 <div class="project-card-body"><span class="tag">02 / Analytical</span><h3>Quantitative Analysis &amp; Data Modelling</h3><p>An independent analytical project exploring U.S. retail sales through data cleaning, reconciliation, forecasting and risk modelling, supported by structured reporting and automated workflows.</p><span class="card-link">View project ↗</span></div>
 </a>
-<a class="project-card" href="projects/ai-data-annotation/index.html">
+<a class="project-card reveal reveal-delay-3" href="projects/ai-data-annotation/index.html">
 <img alt="Annotated street-scene demonstration frame" class="project-media" loading="lazy" src="annotation/street_scene_frame_00340_annotated.webp"/>
 <div class="project-card-body"><span class="tag">03 / AI data</span><h3>AI Data Annotation &amp; Task Design</h3><p>A collection of independently generated demonstration samples showcasing object annotation, video labelling, timestamped transcription and structured annotation outputs, developed to demonstrate practical AI data annotation capabilities.</p><span class="card-link">View project ↗</span></div>
 </a>
 </div></div></section>
-<section class="section" id="services"><div class="wrap"><div class="section-head"><div><div class="eyebrow">03 / What I can contribute</div><h2>Ways to work<br/>together.</h2></div><p>Practical support across creative production and detail-oriented digital work.</p></div><div class="services"><article class="service"><small>01 — CREATIVE</small><h3>Video &amp; visual content</h3><p>Video editing, event coverage, visual storytelling and content support for digital platforms.</p></article><article class="service"><small>02 — ANALYTICAL</small><h3>Research &amp; data support</h3><p>Research assistance, spreadsheet analysis, data organisation and clear reporting.</p></article><article class="service"><small>03 — AI &amp; LANGUAGE</small><h3>Annotation &amp; task design</h3><p>Transcription, timestamped captioning, audio/video labelling, prompt writing, task design and AI task evaluation.</p></article></div></div></section>
-<section class="section" id="process"><div class="wrap"><div class="section-head"><div><div class="eyebrow">04 / How I approach work</div><h2>Clarity at every<br/>stage.</h2></div><p>A structured approach that keeps objectives clear, encourages thoughtful execution and turns ideas into purposeful results.</p></div><div class="process-grid"><article class="process"><span class="n">01 / UNDERSTAND</span><h3>Understand</h3><p>Listen carefully, review the brief and define the core objective before moving forward.</p></article><article class="process"><span class="n">02 / CREATE</span><h3>Make the Work</h3><p>Create, develop or analyse with precision, care and attention to detail.</p></article><article class="process"><span class="n">03 / REFINE</span><h3>Review &amp; refine</h3><p>Review the work, refine where necessary and deliver a clear, polished result.</p></article></div></div></section>
-<section class="section" id="tools"><div class="wrap about-grid"><div><div class="eyebrow">05 / Tools &amp; practice</div><div class="about-mark">The right tool<br/>for the task.</div></div><div><p class="about-text">A flexible toolkit for <strong>creating, analysing and organising</strong> across different disciplines.</p><p class="about-sub">Tools I use across creative production, analytical work and AI-assisted workflows:</p><div class="tool-list"><span class="tool-category">Video production</span><span>CapCut</span><span>VN Video Editor</span><span>DaVinci Resolve</span><span>Google Flow</span><span class="tool-category">Design</span><span>Adobe Photoshop</span><span>Adobe Illustrator</span><span>Adobe Lightroom</span><span>Figma</span><span class="tool-category">Productivity &amp; data</span><span>Google Docs</span><span>Google Sheets</span><span>Microsoft Word</span><span>Microsoft Excel</span><span class="tool-category">Media processing</span><span>FFmpeg</span><span>FFprobe</span><span class="tool-category">AI assistants</span><span>ChatGPT</span><span>Claude</span><span>Gemini</span><span>Microsoft Copilot</span><span class="tool-category">Visual AI</span><span>Canva AI</span><span class="tool-category">Forms</span><span>Tally</span></div></div></div></section>
-<section class="contact" id="contact"><div class="wrap"><div class="eyebrow">06 / Start a conversation</div><h2>Have a thoughtful project in <em>mind?</em></h2><div class="contact-row"><p>I'm open to meaningful opportunities, collaborations and professional conversations across creative media, research, data and AI-focused work. If you have a project in mind, I'd be glad to hear about it.</p><a class="btn" href="mailto:elmahary.lab@gmail.com?subject=Hello%20from%20your%20portfolio">Get in touch ↗</a></div></div></section>
+<section class="section reveal" id="services"><div class="wrap"><div class="section-head"><div><div class="eyebrow">03 / What I can contribute</div><h2>Ways to work<br/>together.</h2></div><p>Practical support across creative production and detail-oriented digital work.</p></div><div class="services"><article class="service reveal reveal-delay-1"><small>01 — CREATIVE</small><h3>Video &amp; visual content</h3><p>Video editing, event coverage, visual storytelling and content support for digital platforms.</p></article><article class="service reveal reveal-delay-2"><small>02 — ANALYTICAL</small><h3>Research &amp; data support</h3><p>Research assistance, spreadsheet analysis, data organisation and clear reporting.</p></article><article class="service reveal reveal-delay-3"><small>03 — AI &amp; LANGUAGE</small><h3>Annotation &amp; task design</h3><p>Transcription, timestamped captioning, audio/video labelling, prompt writing, task design and AI task evaluation.</p></article></div></div></section>
+<section class="section reveal" id="process"><div class="wrap"><div class="section-head"><div><div class="eyebrow">04 / How I approach work</div><h2>Clarity at every<br/>stage.</h2></div><p>A structured approach that keeps objectives clear, encourages thoughtful execution and turns ideas into purposeful results.</p></div><div class="process-grid"><article class="process reveal reveal-delay-1"><span class="n">01 / UNDERSTAND</span><h3>Understand</h3><p>Listen carefully, review the brief and define the core objective before moving forward.</p></article><article class="process reveal reveal-delay-2"><span class="n">02 / CREATE</span><h3>Make the Work</h3><p>Create, develop or analyse with precision, care and attention to detail.</p></article><article class="process reveal reveal-delay-3"><span class="n">03 / REFINE</span><h3>Review &amp; refine</h3><p>Review the work, refine where necessary and deliver a clear, polished result.</p></article></div></div></section>
+<section class="section reveal" id="tools"><div class="wrap about-grid"><div><div class="eyebrow">05 / Tools &amp; practice</div><div class="about-mark">The right tool<br/>for the task.</div></div><div><p class="about-text">A flexible toolkit for <strong>creating, analysing and organising</strong> across different disciplines.</p><p class="about-sub">Tools I use across creative production, analytical work and AI-assisted workflows:</p><div class="tool-list"><span class="tool-category">Video production</span><span>CapCut</span><span>VN Video Editor</span><span>DaVinci Resolve</span><span>Google Flow</span><span class="tool-category">Design</span><span>Adobe Photoshop</span><span>Adobe Illustrator</span><span>Adobe Lightroom</span><span>Figma</span><span class="tool-category">Productivity &amp; data</span><span>Google Docs</span><span>Google Sheets</span><span>Microsoft Word</span><span>Microsoft Excel</span><span class="tool-category">Media processing</span><span>FFmpeg</span><span>FFprobe</span><span class="tool-category">AI assistants</span><span>ChatGPT</span><span>Claude</span><span>Gemini</span><span>Microsoft Copilot</span><span class="tool-category">Visual AI</span><span>Canva AI</span><span class="tool-category">Forms</span><span>Tally</span></div></div></div></section>
+<section class="contact reveal" id="contact"><div class="wrap"><div class="eyebrow">06 / Start a conversation</div><h2>Have a thoughtful project in <em>mind?</em></h2><div class="contact-row"><p>I'm open to meaningful opportunities, collaborations and professional conversations across creative media, research, data and AI-focused work. If you have a project in mind, I'd be glad to hear about it.</p><a class="btn" href="mailto:elmahary.lab@gmail.com?subject=Hello%20from%20your%20portfolio">Get in touch ↗</a></div></div></section>
 </main><footer><div class="wrap footer-row"><span>© <span id="year"></span> ELMAHARY LAB — ABDULMALIK ABDULJELEEL</span><span>BUILT WITH CURIOSITY &amp; INTENTION.</span></div></footer>
-<script>const menu=document.getElementById('menu');const nav=document.getElementById('navlinks');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'×':'☰'});nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰'}));document.getElementById('year').textContent=new Date().getFullYear();</script>
+<script>
+const menu=document.getElementById('menu');
+const nav=document.getElementById('navlinks');
+menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'×':'☰'});
+nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰'}));
+document.getElementById('year').textContent=new Date().getFullYear();
+
+// Reveal sections as they enter the viewport. Content remains visible if this API is unavailable.
+if('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  document.body.classList.add('motion-ready');
+  const revealObserver=new IntersectionObserver((entries,observer)=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target)}
+    });
+  },{threshold:0.12,rootMargin:'0px 0px -45px 0px'});
+  document.querySelectorAll('.reveal').forEach(element=>revealObserver.observe(element));
+}
+
+// Lightweight reading-progress line; updates only while the page is scrolled.
+const progress=document.getElementById('scrollProgress');
+let progressTicking=false;
+function updateScrollProgress(){
+  const scrollable=document.documentElement.scrollHeight-window.innerHeight;
+  const amount=scrollable>0?(window.scrollY/scrollable)*100:0;
+  progress.style.width=amount+'%';
+  progressTicking=false;
+}
+window.addEventListener('scroll',()=>{
+  if(!progressTicking){window.requestAnimationFrame(updateScrollProgress);progressTicking=true}
+},{passive:true});
+updateScrollProgress();
+</script>
 </body></html>
+
+
