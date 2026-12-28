@@ -1,0 +1,772 @@
+{
+  "street_scene": {
+    "metadata": {
+      "title": "Street scene: fruit stall",
+      "source": "synthetic scripted scenario (no real footage)",
+      "duration_sec": 30.0,
+      "fps": 25,
+      "resolution": "1280x720",
+      "language": "en"
+    },
+    "transcription": [
+      {
+        "id": "T001",
+        "start": "00:00:00,000",
+        "end": "00:00:03,200",
+        "speaker": null,
+        "type": "sound_event",
+        "text": "Ambient: traffic, distant horn"
+      },
+      {
+        "id": "T002",
+        "start": "00:00:03,200",
+        "end": "00:00:06,000",
+        "speaker": "Vendor",
+        "type": "speech",
+        "text": "Fresh oranges, two for five hundred naira!"
+      },
+      {
+        "id": "T003",
+        "start": "00:00:06,400",
+        "end": "00:00:09,000",
+        "speaker": "Customer",
+        "type": "speech",
+        "text": "How much for a bag of six?"
+      },
+      {
+        "id": "T004",
+        "start": "00:00:09,200",
+        "end": "00:00:12,500",
+        "speaker": "Vendor",
+        "type": "speech",
+        "text": "Eight hundred, and I'll add one free."
+      },
+      {
+        "id": "T005",
+        "start": "00:00:12,800",
+        "end": "00:00:14,500",
+        "speaker": null,
+        "type": "sound_event",
+        "text": "Motorcycle passes, engine noise"
+      },
+      {
+        "id": "T006",
+        "start": "00:00:14,800",
+        "end": "00:00:17,600",
+        "speaker": "Customer",
+        "type": "speech",
+        "text": "Okay, I'll take it. Do you have change for a thousand?"
+      },
+      {
+        "id": "T007",
+        "start": "00:00:18,000",
+        "end": "00:00:20,500",
+        "speaker": "Vendor",
+        "type": "speech",
+        "text": "Yes, one moment."
+      },
+      {
+        "id": "T008",
+        "start": "00:00:21,000",
+        "end": "00:00:23,000",
+        "speaker": null,
+        "type": "sound_event",
+        "text": "Overlapping speech, unintelligible"
+      },
+      {
+        "id": "T009",
+        "start": "00:00:23,500",
+        "end": "00:00:26,000",
+        "speaker": "Customer",
+        "type": "speech",
+        "text": "Thank you, have a good day."
+      },
+      {
+        "id": "T010",
+        "start": "00:00:26,200",
+        "end": "00:00:30,000",
+        "speaker": null,
+        "type": "sound_event",
+        "text": "Ambient: traffic continues"
+      }
+    ],
+    "audio": [
+      {
+        "id": "A001",
+        "start": 0.0,
+        "end": 3.2,
+        "audio_class": "ambient_noise",
+        "speaker": null,
+        "background_noise": "medium",
+        "overlap": false,
+        "intelligibility": "n/a",
+        "emotion": "n/a"
+      },
+      {
+        "id": "A002",
+        "start": 3.2,
+        "end": 6.0,
+        "audio_class": "speech",
+        "speaker": "Vendor",
+        "background_noise": "medium",
+        "overlap": false,
+        "intelligibility": "clear",
+        "emotion": "upbeat"
+      },
+      {
+        "id": "A003",
+        "start": 6.4,
+        "end": 9.0,
+        "audio_class": "speech",
+        "speaker": "Customer",
+        "background_noise": "medium",
+        "overlap": false,
+        "intelligibility": "clear",
+        "emotion": "curious"
+      },
+      {
+        "id": "A004",
+        "start": 9.2,
+        "end": 12.5,
+        "audio_class": "speech",
+        "speaker": "Vendor",
+        "background_noise": "medium",
+        "overlap": false,
+        "intelligibility": "clear",
+        "emotion": "friendly"
+      },
+      {
+        "id": "A005",
+        "start": 12.8,
+        "end": 14.5,
+        "audio_class": "noise_event",
+        "speaker": null,
+        "background_noise": "high",
+        "overlap": false,
+        "intelligibility": "n/a",
+        "emotion": "n/a"
+      },
+      {
+        "id": "A006",
+        "start": 14.8,
+        "end": 17.6,
+        "audio_class": "speech",
+        "speaker": "Customer",
+        "background_noise": "medium",
+        "overlap": false,
+        "intelligibility": "clear",
+        "emotion": "neutral"
+      },
+      {
+        "id": "A007",
+        "start": 18.0,
+        "end": 20.5,
+        "audio_class": "speech",
+        "speaker": "Vendor",
+        "background_noise": "medium",
+        "overlap": false,
+        "intelligibility": "clear",
+        "emotion": "neutral"
+      },
+      {
+        "id": "A008",
+        "start": 21.0,
+        "end": 23.0,
+        "audio_class": "overlapping_speech",
+        "speaker": null,
+        "background_noise": "medium",
+        "overlap": true,
+        "intelligibility": "unintelligible",
+        "emotion": "n/a"
+      },
+      {
+        "id": "A009",
+        "start": 23.5,
+        "end": 26.0,
+        "audio_class": "speech",
+        "speaker": "Customer",
+        "background_noise": "low",
+        "overlap": false,
+        "intelligibility": "clear",
+        "emotion": "warm"
+      },
+      {
+        "id": "A010",
+        "start": 26.2,
+        "end": 30.0,
+        "audio_class": "ambient_noise",
+        "speaker": null,
+        "background_noise": "medium",
+        "overlap": false,
+        "intelligibility": "n/a",
+        "emotion": "n/a"
+      }
+    ],
+    "motion": [
+      {
+        "id": "M001",
+        "actor_ids": [
+          "S08"
+        ],
+        "start": 0.0,
+        "end": 30.0,
+        "action": "driving_slowly",
+        "direction": "left to right",
+        "note": "Slow background traffic"
+      },
+      {
+        "id": "M002",
+        "actor_ids": [
+          "S06"
+        ],
+        "start": 3.2,
+        "end": 6.0,
+        "action": "gesturing",
+        "direction": "toward customer",
+        "note": "Vendor holds up an orange and waves"
+      },
+      {
+        "id": "M003",
+        "actor_ids": [
+          "S07"
+        ],
+        "start": 5.5,
+        "end": 9.0,
+        "action": "walking",
+        "direction": "right to left",
+        "note": "Customer approaches the stall and stops"
+      },
+      {
+        "id": "M004",
+        "actor_ids": [
+          "S06"
+        ],
+        "start": 9.2,
+        "end": 12.5,
+        "action": "lifting_object",
+        "direction": "upward",
+        "note": "Vendor lifts a bag of oranges"
+      },
+      {
+        "id": "M005",
+        "actor_ids": [
+          "S09"
+        ],
+        "start": 12.8,
+        "end": 14.5,
+        "action": "driving_fast",
+        "direction": "left to right",
+        "note": "Motorcycle crosses the frame"
+      },
+      {
+        "id": "M006",
+        "actor_ids": [
+          "S07"
+        ],
+        "start": 14.8,
+        "end": 17.6,
+        "action": "reaching",
+        "direction": "toward pocket",
+        "note": "Customer takes out cash"
+      },
+      {
+        "id": "M007",
+        "actor_ids": [
+          "S06"
+        ],
+        "start": 18.0,
+        "end": 20.5,
+        "action": "turning_and_bending",
+        "direction": "away from camera",
+        "note": "Vendor looks for change"
+      },
+      {
+        "id": "M008",
+        "actor_ids": [
+          "S06"
+        ],
+        "start": 21.0,
+        "end": 23.0,
+        "action": "counting_cash",
+        "direction": "n/a",
+        "note": "Vendor counts the change"
+      },
+      {
+        "id": "M009",
+        "actor_ids": [
+          "S07"
+        ],
+        "start": 23.5,
+        "end": 26.0,
+        "action": "receiving_object",
+        "direction": "toward vendor",
+        "note": "Customer takes the bag and nods"
+      },
+      {
+        "id": "M010",
+        "actor_ids": [
+          "S07"
+        ],
+        "start": 26.2,
+        "end": 30.0,
+        "action": "walking",
+        "direction": "toward frame right",
+        "note": "Customer leaves the frame"
+      }
+    ],
+    "camera": [
+      {
+        "id": "C001",
+        "start": 0.0,
+        "end": 4.0,
+        "movement": "static",
+        "speed": "n/a",
+        "note": "Wide establishing shot, locked off"
+      },
+      {
+        "id": "C002",
+        "start": 4.0,
+        "end": 9.0,
+        "movement": "dolly_in",
+        "speed": "slow",
+        "note": "Push-in toward the fruit stall"
+      },
+      {
+        "id": "C003",
+        "start": 9.0,
+        "end": 12.5,
+        "movement": "static",
+        "speed": "n/a",
+        "note": "Medium shot on stall and customer"
+      },
+      {
+        "id": "C004",
+        "start": 12.5,
+        "end": 15.0,
+        "movement": "pan_right",
+        "speed": "medium",
+        "note": "Follows motorcycle crossing left to right"
+      },
+      {
+        "id": "C005",
+        "start": 15.0,
+        "end": 21.0,
+        "movement": "static",
+        "speed": "n/a",
+        "note": "Medium shot, locked off"
+      },
+      {
+        "id": "C006",
+        "start": 21.0,
+        "end": 24.0,
+        "movement": "handheld",
+        "speed": "low",
+        "note": "Slight shake, no deliberate direction"
+      },
+      {
+        "id": "C007",
+        "start": 24.0,
+        "end": 26.5,
+        "movement": "zoom_in",
+        "speed": "medium",
+        "note": "Optical zoom toward customer"
+      },
+      {
+        "id": "C008",
+        "start": 26.5,
+        "end": 30.0,
+        "movement": "dolly_out",
+        "speed": "slow",
+        "note": "Pull back to wide shot"
+      }
+    ]
+  },
+  "office_meeting": {
+    "metadata": {
+      "title": "Office meeting: weekly sync",
+      "source": "synthetic scripted scenario (no real footage)",
+      "duration_sec": 40.0,
+      "fps": 25,
+      "resolution": "1280x720",
+      "language": "en"
+    },
+    "transcription": [
+      {
+        "id": "T001",
+        "start": "00:00:00,000",
+        "end": "00:00:03,500",
+        "speaker": "Host",
+        "type": "speech",
+        "text": "Good morning everyone, let us start the weekly sync."
+      },
+      {
+        "id": "T002",
+        "start": "00:00:04,000",
+        "end": "00:00:08,200",
+        "speaker": "Host",
+        "type": "speech",
+        "text": "First item is the onboarding dashboard release."
+      },
+      {
+        "id": "T003",
+        "start": "00:00:08,800",
+        "end": "00:00:13,000",
+        "speaker": "Speaker 2",
+        "type": "speech",
+        "text": "We are on track. Testing finishes Thursday."
+      },
+      {
+        "id": "T004",
+        "start": "00:00:13,500",
+        "end": "00:00:14,800",
+        "speaker": null,
+        "type": "sound_event",
+        "text": "Keyboard typing"
+      },
+      {
+        "id": "T005",
+        "start": "00:00:15,000",
+        "end": "00:00:19,500",
+        "speaker": "Speaker 3",
+        "type": "speech",
+        "text": "One risk: the data export feature still has two open bugs."
+      },
+      {
+        "id": "T006",
+        "start": "00:00:20,000",
+        "end": "00:00:23,500",
+        "speaker": "Host",
+        "type": "speech",
+        "text": "Can we get those resolved before Thursday?"
+      },
+      {
+        "id": "T007",
+        "start": "00:00:24,000",
+        "end": "00:00:24,900",
+        "speaker": null,
+        "type": "sound_event",
+        "text": "Phone buzzes"
+      },
+      {
+        "id": "T008",
+        "start": "00:00:25,000",
+        "end": "00:00:29,000",
+        "speaker": "Speaker 2",
+        "type": "speech",
+        "text": "Yes, I will assign both to the QA team today."
+      },
+      {
+        "id": "T009",
+        "start": "00:00:29,500",
+        "end": "00:00:31,000",
+        "speaker": null,
+        "type": "sound_event",
+        "text": "Laughter"
+      },
+      {
+        "id": "T010",
+        "start": "00:00:31,500",
+        "end": "00:00:36,000",
+        "speaker": "Host",
+        "type": "speech",
+        "text": "Great. Next item, the customer feedback summary."
+      },
+      {
+        "id": "T011",
+        "start": "00:00:36,500",
+        "end": "00:00:40,000",
+        "speaker": null,
+        "type": "sound_event",
+        "text": "Overlapping speech, two speakers"
+      }
+    ],
+    "audio": [
+      {
+        "id": "A001",
+        "start": 0.0,
+        "end": 3.5,
+        "audio_class": "speech",
+        "speaker": "Host",
+        "background_noise": "low",
+        "overlap": false,
+        "intelligibility": "clear",
+        "emotion": "neutral"
+      },
+      {
+        "id": "A002",
+        "start": 4.0,
+        "end": 8.2,
+        "audio_class": "speech",
+        "speaker": "Host",
+        "background_noise": "low",
+        "overlap": false,
+        "intelligibility": "clear",
+        "emotion": "neutral"
+      },
+      {
+        "id": "A003",
+        "start": 8.8,
+        "end": 13.0,
+        "audio_class": "speech",
+        "speaker": "Speaker 2",
+        "background_noise": "low",
+        "overlap": false,
+        "intelligibility": "clear",
+        "emotion": "confident"
+      },
+      {
+        "id": "A004",
+        "start": 13.5,
+        "end": 14.8,
+        "audio_class": "noise_event",
+        "speaker": null,
+        "background_noise": "low",
+        "overlap": false,
+        "intelligibility": "n/a",
+        "emotion": "n/a"
+      },
+      {
+        "id": "A005",
+        "start": 15.0,
+        "end": 19.5,
+        "audio_class": "speech",
+        "speaker": "Speaker 3",
+        "background_noise": "low",
+        "overlap": false,
+        "intelligibility": "clear",
+        "emotion": "concerned"
+      },
+      {
+        "id": "A006",
+        "start": 20.0,
+        "end": 23.5,
+        "audio_class": "speech",
+        "speaker": "Host",
+        "background_noise": "low",
+        "overlap": false,
+        "intelligibility": "clear",
+        "emotion": "curious"
+      },
+      {
+        "id": "A007",
+        "start": 24.0,
+        "end": 24.9,
+        "audio_class": "noise_event",
+        "speaker": null,
+        "background_noise": "low",
+        "overlap": false,
+        "intelligibility": "n/a",
+        "emotion": "n/a"
+      },
+      {
+        "id": "A008",
+        "start": 25.0,
+        "end": 29.0,
+        "audio_class": "speech",
+        "speaker": "Speaker 2",
+        "background_noise": "low",
+        "overlap": false,
+        "intelligibility": "clear",
+        "emotion": "confident"
+      },
+      {
+        "id": "A009",
+        "start": 29.5,
+        "end": 31.0,
+        "audio_class": "non_speech_vocal",
+        "speaker": null,
+        "background_noise": "low",
+        "overlap": false,
+        "intelligibility": "n/a",
+        "emotion": "n/a"
+      },
+      {
+        "id": "A010",
+        "start": 31.5,
+        "end": 36.0,
+        "audio_class": "speech",
+        "speaker": "Host",
+        "background_noise": "low",
+        "overlap": false,
+        "intelligibility": "clear",
+        "emotion": "upbeat"
+      },
+      {
+        "id": "A011",
+        "start": 36.5,
+        "end": 40.0,
+        "audio_class": "overlapping_speech",
+        "speaker": null,
+        "background_noise": "low",
+        "overlap": true,
+        "intelligibility": "partial",
+        "emotion": "n/a"
+      }
+    ],
+    "motion": [
+      {
+        "id": "M001",
+        "actor_ids": [
+          "O05"
+        ],
+        "start": 0.0,
+        "end": 3.5,
+        "action": "gesturing",
+        "direction": "toward group",
+        "note": "Host opens the meeting with an open-hand gesture"
+      },
+      {
+        "id": "M002",
+        "actor_ids": [
+          "O05"
+        ],
+        "start": 4.0,
+        "end": 8.2,
+        "action": "pointing",
+        "direction": "toward screen",
+        "note": "Host points at the display"
+      },
+      {
+        "id": "M003",
+        "actor_ids": [
+          "O06"
+        ],
+        "start": 8.8,
+        "end": 13.0,
+        "action": "talking_with_gestures",
+        "direction": "n/a",
+        "note": "Small hand movements while speaking"
+      },
+      {
+        "id": "M004",
+        "actor_ids": [
+          "O08"
+        ],
+        "start": 13.5,
+        "end": 14.8,
+        "action": "typing",
+        "direction": "n/a",
+        "note": "Participant types on laptop"
+      },
+      {
+        "id": "M005",
+        "actor_ids": [
+          "O07"
+        ],
+        "start": 15.0,
+        "end": 19.5,
+        "action": "leaning_forward",
+        "direction": "toward table",
+        "note": "Speaker 3 leans in while raising the risk"
+      },
+      {
+        "id": "M006",
+        "actor_ids": [
+          "O05"
+        ],
+        "start": 20.0,
+        "end": 23.5,
+        "action": "nodding",
+        "direction": "n/a",
+        "note": "Host nods while asking the question"
+      },
+      {
+        "id": "M007",
+        "actor_ids": [
+          "O08"
+        ],
+        "start": 24.0,
+        "end": 24.9,
+        "action": "picking_up_phone",
+        "direction": "toward hand",
+        "note": "Participant checks the buzzing phone"
+      },
+      {
+        "id": "M008",
+        "actor_ids": [
+          "O05",
+          "O06",
+          "O07"
+        ],
+        "start": 29.5,
+        "end": 31.0,
+        "action": "laughing",
+        "direction": "n/a",
+        "note": "Participants smile and laugh"
+      },
+      {
+        "id": "M009",
+        "actor_ids": [
+          "O05"
+        ],
+        "start": 31.5,
+        "end": 36.0,
+        "action": "turning_head",
+        "direction": "toward whiteboard",
+        "note": "Host glances at the whiteboard while speaking"
+      },
+      {
+        "id": "M010",
+        "actor_ids": [
+          "O06",
+          "O07"
+        ],
+        "start": 36.5,
+        "end": 40.0,
+        "action": "talking_simultaneously",
+        "direction": "n/a",
+        "note": "Two participants speak at once"
+      }
+    ],
+    "camera": [
+      {
+        "id": "C001",
+        "start": 0.0,
+        "end": 8.0,
+        "movement": "static",
+        "speed": "n/a",
+        "note": "Wide shot of meeting table, locked off"
+      },
+      {
+        "id": "C002",
+        "start": 8.0,
+        "end": 13.0,
+        "movement": "pan_right",
+        "speed": "slow",
+        "note": "Pan from host to Speaker 2"
+      },
+      {
+        "id": "C003",
+        "start": 13.0,
+        "end": 24.0,
+        "movement": "static",
+        "speed": "n/a",
+        "note": "Wide shot, locked off"
+      },
+      {
+        "id": "C004",
+        "start": 24.0,
+        "end": 29.0,
+        "movement": "zoom_in",
+        "speed": "slow",
+        "note": "Slow zoom toward Speaker 2"
+      },
+      {
+        "id": "C005",
+        "start": 29.0,
+        "end": 36.0,
+        "movement": "static",
+        "speed": "n/a",
+        "note": "Medium shot on host"
+      },
+      {
+        "id": "C006",
+        "start": 36.0,
+        "end": 40.0,
+        "movement": "handheld",
+        "speed": "low",
+        "note": "Slight shake as discussion overlaps"
+      }
+    ]
+  }
+}
